@@ -1,42 +1,25 @@
-# Evangelion UI Artboard
+<div align="center">
 
-Inspired by [this album](https://imgur.com/a/gfcEr) of screenshots from Neon Genesis Evangelion movies and episodes. Not a real screen from any of those shots — just a playground for UI elements.
+# Neon Genesis Evangelion UI Artboard
 
-Original CodePen: [https://codepen.io/hlfcoding/pen/oXpWOV](https://codepen.io/hlfcoding/pen/oXpWOV)
+_Human Instrumentality Project — Interface Blueprint_
 
-## Project structure
+![preview](screenshots/preview.png)
 
-```
-evangelion-ui-artboard/
-├── src/          # source files
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
-├── dist/         # production build
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
-└── package.json
-```
+> Fork of [hlfcoding's CodePen](https://codepen.io/hlfcoding/pen/oXpWOV) — inspired by [this album](https://imgur.com/a/gfcEr) of screenshots from Neon Genesis Evangelion.<br>
+> Not a real screen from any of those shots. Just a playground for UI elements. は新準備！
 
-## Getting started
+[![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE.txt)
+![HTML](https://img.shields.io/badge/HTML-vanilla-orange)
+![CSS](https://img.shields.io/badge/CSS-vanilla-orange)
+![JS](https://img.shields.io/badge/JS-vanilla-orange)
 
-```bash
-npm install
-```
+</div>
 
-### Development
+## 概要 · Overview
 
-Serves `src/` with live reload on `http://localhost:3000`:
+A faithful recreation of **NERV's HUD aesthetic**: blinking danger labels, hexagonal grids, kanji overlays, and glowing orange on black. Built with zero dependencies, pure HTML/CSS/JS.
 
-```bash
-npm run dev
-```
+---
 
-### Preview
-
-Serves `dist/` on `http://localhost:4000`:
-
-```bash
-npm run preview
-```
+超越 • COMPILED IN PRODUCTION. EXECUTION BY [CHRLNTSH.EXE](https://www.charlintosh.dev). ALL SYSTEMS NOMINAL.

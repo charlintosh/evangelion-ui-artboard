@@ -1,0 +1,12 @@
+{
+  "name": "evangelion-ui-artboard",
+  "version": "1.0.0",
+  "description": "Neon Genesis Evangelion-inspired UI artboard",
+  "scripts": {
+    "dev": "live-server src --port=3000 --open=/index.html",
+    "preview": "live-server dist --port=4000 --open=/index.html"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
